@@ -39,7 +39,7 @@
   },
   "packageManager": "pnpm@9.15.9",
   "devDependencies": {
-    "aislop": "0.20.1",
+    "aislop": "0.22.2",
     "turbo": "^2.1.1"
   }
 }
