@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       aislop:
-        specifier: 0.20.1
-        version: 0.20.1
+        specifier: 0.22.2
+        version: 0.22.2
       turbo:
         specifier: ^2.1.1
         version: 2.9.16
@@ -2370,8 +2370,8 @@ packages:
     resolution: {integrity: sha512-MnA+YT8fwfJPgBx3m60MNqakm30XOkyIoH1y6huTQvC0PwZG7ki8NacLBcrPbNoo8vEZy7Jpuk7+jMO+CUovTQ==}
     engines: {node: '>= 14'}
 
-  aislop@0.20.1:
-    resolution: {integrity: sha512-lknUuqYrXRqmxGtdaURxoPNO4Har9upzYQE0RPEfgRODBnwDoRsq3OeoYphvVGWyGfYNd2QTI7J8pC69vFONuQ==}
+  aislop@0.22.2:
+    resolution: {integrity: sha512-nkIFydGEvpQFSMfSsABpYQoGtXc82k0bwg3tYTpHnyn87KBofOH4VnXepZ4yh+IUnYCSClQE4BgHuB6JVBQk6A==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -7637,7 +7637,7 @@ snapshots:
 
   agent-base@7.1.4: {}
 
-  aislop@0.20.1:
+  aislop@0.22.2:
     dependencies:
       '@biomejs/biome': 2.6.7
       '@clack/prompts': 1.9.0
