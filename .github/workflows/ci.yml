@@ -128,7 +128,7 @@ jobs:
           node-version: 20.x
           cache: pnpm
           cache-dependency-path: pnpm-lock.yaml
-      - uses: j5ik2o/ci/actions/aislop-bootstrap-verify@aislop-check-v8
+      - uses: j5ik2o/ci/actions/aislop-bootstrap-verify@aislop-check-v12
       - run: |
           pnpm install --frozen-lockfile
           pnpm run check:aislop
